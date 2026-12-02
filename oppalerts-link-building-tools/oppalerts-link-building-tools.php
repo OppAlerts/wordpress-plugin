@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 /**
  * Plugin Name:       OppAlerts Link Building Tools
- * Plugin URI:        https://oppalerts.com/
+ * Plugin URI:        https://github.com/OppAlerts/wordpress-plugin
  * Description:       OppAlerts is link building tools for AI search visibility and SEO. Monitor PageRank history, new backlinks, unlinked brand mentions, link prospects, and competitor link gaps right in WordPress.
  * Version:           0.1.0
  * Requires at least: 6.2
